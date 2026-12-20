@@ -46,3 +46,7 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# AI workflow (run state, local worktrees)
+.implement/
+.claude/worktrees/
