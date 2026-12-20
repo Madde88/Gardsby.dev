@@ -1,0 +1,14 @@
+{
+ "description": "Invalid layout with one error per check family",
+ "files": {
+  ".claude/settings.json": "{\n  \"hooks\": {\n    \"PreToolUse\": [\n      {\n        \"matcher\": \"Bash\",\n        \"hooks\": [\n          {\n            \"type\": \"command\",\n            \"command\": \"node\",\n            \"args\": [\n              \".claude/hooks/readonly-guard.mjs\"\n            ],\n            \"timeout\": 10,\n            \"onFailure\": \"block\"\n          }\n        ]\n      }\n    ]\n  }\n}\n",
+  ".claude/hooks/readonly-guard.mjs": "// guard\n",
+  ".claude/skills/demo/SKILL.md": "---\nname: wrong\ndescription: Use when: broken colon\nbogus: 1\n---\n\nbody\n",
+  ".claude/skills/demo/references/detail.md": "# Ref\n\nsee references/other.md\n",
+  ".claude/skills/other/SKILL.md": "---\nname: other\ndescription: Another skill.\n---\n\nbody\n",
+  ".claude/agents/worker.md": "---\nname: other-name\ndescription: x\nmodel: gpt4\ntools: Read, Frobnicate\nskills:\n  - missing\n---\n",
+  ".claude/rules/tests.md": "---\npaths:\n  - '**/*.test.*'\n---\n\nrule\n",
+  "CLAUDE.md": "# Project\n",
+  "AGENTS.md": "# Agents\n"
+ }
+}

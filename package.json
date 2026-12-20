@@ -1,0 +1,14 @@
+{
+  "name": "gardsby.dev",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check:ai": "node scripts/check-ai-files.mjs",
+    "check:ai-tests": "node --test \".claude/hooks/*.test.mjs\" \"scripts/*.test.mjs\"",
+    "check": "pnpm check:ai && pnpm check:ai-tests"
+  }
+}
