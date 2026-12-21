@@ -1,0 +1,87 @@
+{
+  "approvedBy": "Madde88",
+  "approvedOn": "2026-12-20",
+  "source": "Project card review page; drafts written from the owner's repositories, edited and approved by the owner (D-33, D-40)",
+  "note": "Swedish site copy. Status values: live, beta, dev (under utveckling), private (privat projekt). Images are in docs/content-approved/images/<id>/.",
+  "projects": [
+    {
+      "id": "k9tracker",
+      "title": "K9Tracker",
+      "problem": "Spårhundsförare saknar ett enkelt sätt att dokumentera och följa upp sina spår med GPS.",
+      "solution": "En mobilapp där man lägger och följer spår, ser sträcka och liggtid på karta och synkar till molnet, med ett eget API och en webbplats.",
+      "role": "Byggt själv: appen, API:t och webbplatsen.",
+      "tags": [".NET MAUI", "ASP.NET Core", "PostgreSQL", "Azure", "Next.js"],
+      "status": "dev",
+      "link": null,
+      "images": ["app-my-dogs.png", "app-live-tracking.png", "app-dashboard.png"]
+    },
+    {
+      "id": "wedding-guest-gallery",
+      "title": "Wedding Guest Gallery",
+      "problem": "Bröllopsgäster tar många bilder, men paret får sällan se dem samlade.",
+      "solution": "Gästerna scannar en QR-kod och laddar upp bilder direkt från mobilen utan app. Värden granskar och laddar ned allt som ZIP.",
+      "role": "Byggt själv.",
+      "tags": ["Next.js", "Supabase", "Stripe", "TypeScript", "Vercel"],
+      "status": "beta",
+      "link": null,
+      "images": ["wedding-guest-gallery-logo.png", "brollopsalbum-logo.png"]
+    },
+    {
+      "id": "ai-templates",
+      "title": "AI-Templates",
+      "problem": "AI-agenter som skriver kod ger ojämn kvalitet utan fasta steg och en ansvarig människa.",
+      "solution": "Ett öppet arbetsflöde med planerare, implementerare, granskare och kvalitetsgrindar, där en människa beslutar och mergar. Mallar att kopiera in i ett repo.",
+      "role": "Byggt själv.",
+      "tags": ["Claude Code", "Markdown", "Node.js", "Git"],
+      "status": "live",
+      "link": null,
+      "codeLink": "https://github.com/Madde88/AI-Templates",
+      "images": []
+    },
+    {
+      "id": "hunddagboken",
+      "title": "Hunddagboken",
+      "problem": "Träning, mat, vikt och mål för hunden hamnar i anteckningar och minnet.",
+      "solution": "En mobilapp med hundprofiler, loggbok, aktiviteter och målplaner, mot ett eget API med inloggning och bildlagring i Azure.",
+      "role": "Byggt själv.",
+      "tags": [".NET MAUI", ".NET 9", "ASP.NET Core", "Azure"],
+      "status": "private",
+      "link": null,
+      "images": [],
+      "ownerNote": "The image candidates were the wrong images; the owner supplies new ones."
+    },
+    {
+      "id": "agility-course-designer",
+      "title": "Agility Course Designer",
+      "problem": "Agilitybanor ritas ofta för hand eller i allmänna ritverktyg som inte kan hindrens mått.",
+      "solution": "Ett webbverktyg för att rita banor i 2D, senare visa dem i 3D och sätta ut dem med AR.",
+      "role": "Byggt själv.",
+      "tags": ["Next.js", "TypeScript", ".NET 10", "pnpm"],
+      "status": "dev",
+      "link": null,
+      "images": []
+    },
+    {
+      "id": "stalljournalen",
+      "title": "Stalljournalen",
+      "problem": "Journaler över djur som kommer och går förs ofta på papper eller i kalkylblad.",
+      "solution": "En mobilapp för djurregister och in- och utleveransjournaler, med import från Excel/CSV, säkerhetskopior och export.",
+      "role": "Byggt själv.",
+      "tags": [".NET MAUI", ".NET 9", "SQLite", "EF Core"],
+      "status": "private",
+      "link": null,
+      "images": []
+    },
+    {
+      "id": "gardsby-hundservice",
+      "title": "Gardsby Hundservice",
+      "problem": "Hundtränarens gamla webbplats var svår att uppdatera och syntes dåligt i sökmotorer.",
+      "solution": "En ny webbplats där innehållet redigeras i ett CMS och sidorna byggs med Next.js, med SEO-metadata och sitemap.",
+      "role": "Byggt själv.",
+      "tags": ["Next.js", "TypeScript", "Hygraph", "GraphQL", "Tailwind CSS"],
+      "status": "live",
+      "link": null,
+      "images": []
+    }
+  ]
+}
